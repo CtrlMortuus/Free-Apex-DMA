@@ -1,43 +1,80 @@
+# | Mortuus DMA
+### [website](https://mortuus.xyz) / [discord](https://discord.gg/WbVkArHDrs) |
 
-|           Mortuus DMA  
-  [website](https://mortuus.xyz)   /  [discord](https://discord.gg/EwcsJrVuXv) |
-================================================================
+Free DMA software for **Warzone & BO7** and **FN**, run from one launcher.
+Every account gets **60 minutes free** per rolling 24 hours. **All Access** ($30/month) removes the limit on every game.
 
-[1] Download the Repository / Files
-    (Run these steps on your SECOND PC) 
+---
 
+## [1] Download (run these steps on your SECOND PC)
 
-    > Download the latest  build.
-      Extract all files into any directory you prefer.
+```
+> Download Mortuus-Launcher.exe from this repo or from https://mortuus.xyz
+  Put it in any folder you like and open it.
+  The launcher keeps itself up to date.
+```
 
+## [2] Sign in
 
-[2] Required DLL Notice   
+```
+> Make an account on https://mortuus.xyz
+  Link your Discord and stay in the server. It is required to launch.
+  Sign in to the launcher with the same account.
+```
 
-    ⚠  Do NOT launch MortuusApex.exe without the DLL files.
-       The program will fail immediately.
+## [3] Install and launch
 
+```
+> Pick a game in the launcher and press Install.
+  The launcher downloads every file the game needs and checks each one.
+  Press Launch. Always start games from the launcher, never the exe directly.
+```
 
-[3] Menu Preview
+## [4] Launcher Preview
 
-    > View upcoming features here:
-      https://mortuus.xyz
+```
+> View upcoming features here:
+  https://mortuus.xyz
+```
 
-![menu-CeRABSLp](https://i.imgur.com/uUAbz2I.png)
+![Mortuus Launcher](launcher.png)
 
-|
-                     System Requirements
-=
+---
 
-    • DMA Card required.
-    • Ensure compatible firmware is installed before use.
+## | System Requirements
 
+| | |
+|---|---|
+| Second PC | Windows 10 or 11, 64 bit, 8 GB RAM minimum |
+| DMA | A DMA card in your gaming PC, connected to the second PC |
+| Firmware | Compatible firmware installed on the DMA card before use |
+| Internet | A stable connection (the launcher checks in while you play) |
+| Account | Mortuus account with Discord linked |
 
-|
-                   Community & Support
-=
+## | Free vs All Access
 
-    > Join the Discord for updates, support, and feedback:
-      https://discord.gg/EwcsJrVuXv
+| | Free | All Access |
+|---|---|---|
+| Launch time | 60 min per rolling 24 hours, shared across every game | Unlimited |
+| Games | Every enabled game | Every enabled game |
+| Price | Free | $30/month at [mortuus.xyz](https://mortuus.xyz) |
+
+Your time is counted by our server, so it keeps counting no matter what your PC clock says. Access is tied to your account; there is no key to redeem.
+
+## | Good to know
+
+- One account works on one PC at a time. Changed PCs? Open a ticket in Discord for a reset.
+- Do not swap or edit the files the launcher downloads. Modified files are refused.
+- If antivirus removes a file, restore it and press Update in the launcher.
+- Updates show up in the launcher and in the Discord updates channel.
+
+## | Support
+
+Join the [Discord](https://discord.gg/WbVkArHDrs) and open a ticket.
+
+---
+
+*Use at your own risk. No third party software can promise a game publisher will allow it, and account restrictions can happen.*
 
 <!-- versions:start -->
 ## | Latest Versions
