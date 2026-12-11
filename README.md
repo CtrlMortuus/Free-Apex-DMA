@@ -37,6 +37,16 @@
 =
 
     > Join the Discord for updates, support, and feedback:
-      https://discord.gg/EwcsJrVuXv 
+      https://discord.gg/EwcsJrVuXv
 
+<!-- versions:start -->
+## | Latest Versions
 
+| Software | Version | Updated | What changed |
+|---|---|---|---|
+| Warzone & BO7 | v1.0.5 | 2026-11-28 | Bug fixes and improvements. |
+| FN | v1.0.11 | 2026-12-06 | Bug fixes and improvements. |
+| Launcher | v1.0.19 | 2026-11-28 | Bug fixes. |
+
+_This table updates by itself whenever a new version is released._
+<!-- versions:end -->
