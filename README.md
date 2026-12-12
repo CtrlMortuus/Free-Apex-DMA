@@ -82,7 +82,7 @@ Join the [Discord](https://discord.gg/WbVkArHDrs) and open a ticket.
 | Software | Version | Updated | What changed |
 |---|---|---|---|
 | Warzone & BO7 | v1.0.5 | 2026-11-28 | Bug fixes and improvements. |
-| FN | v1.0.12 | 2026-12-12 | Fixed the Microsoft popup on first launch that could not be clicked. |
+| FN | v1.0.13 | 2026-12-12 | Web radar is back. |
 | Launcher | v1.0.19 | 2026-11-28 | Bug fixes. |
 
 _This table updates by itself whenever a new version is released._
